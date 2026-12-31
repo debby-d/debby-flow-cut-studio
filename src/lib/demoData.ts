@@ -154,7 +154,7 @@ export function createDemoProject(): Project {
 
   const now = Date.now();
   return {
-    id: uid("proj"),
+    id: crypto.randomUUID(),
     title: "Canyon Light Retreat",
     updatedAt: now,
     aspectRatio: "16:9",
