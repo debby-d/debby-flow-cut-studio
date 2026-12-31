@@ -43,7 +43,7 @@ In your GitHub repository go to **Settings → Secrets and variables → Actions
 
 Push any commit to `main` (or trigger **Run workflow** in GitHub → **Actions**). GitHub Actions executes:
 
-1. `npm ci`
+1. `npm install`
 2. `npm run build` (outputs static Vite app into `dist/`)
 3. `wrangler deploy` (publishes `cloudflare/worker.ts` + `dist/` together on one free `*.workers.dev` URL)
 
