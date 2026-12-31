@@ -10,7 +10,7 @@ not_found_handling = "single-page-application"
 
 # Optional observability (kept minimal)
 [observability]
-enabled = false
+enabled = true
 
 # Set your encrypted API key once via CLI or Cloudflare dashboard:
 #   npx wrangler secret put GEMINI_API_KEY
