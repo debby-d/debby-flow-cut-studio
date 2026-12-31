@@ -1,0 +1,16 @@
+name = "flowcut-studio"
+main = "cloudflare/worker.ts"
+compatibility_date = "2026-01-15"
+
+# Serve the built Vite frontend from dist/ alongside the Worker API routes
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# Optional observability (kept minimal)
+[observability]
+enabled = false
+
+# Set your encrypted API key once via CLI or Cloudflare dashboard:
+#   npx wrangler secret put GEMINI_API_KEY

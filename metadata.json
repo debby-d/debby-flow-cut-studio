@@ -1,0 +1,6 @@
+{
+  "name": "FlowCut Studio",
+  "description": "Upload Google Flow images and a script prompt to direct edits, generate Gemini TTS voiceovers, and export multi-format videos (9:16, 16:9, 1:1) — ready for free deployment on GitHub and Cloudflare Workers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
