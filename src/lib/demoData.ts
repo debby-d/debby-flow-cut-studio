@@ -4,7 +4,7 @@ import { uid } from "./mediaUtils";
 
 const DEMO_ASSETS: MediaAsset[] = [
   {
-    id: "demo_dawn",
+    id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100001",
     name: "01_canyon_sanctuary.jpg",
     mimeType: "image/jpeg",
     dataUrl: "/src/assets/images/flow_demo_dawn_desert_1798211212999.jpg",
@@ -12,7 +12,7 @@ const DEMO_ASSETS: MediaAsset[] = [
     height: 768,
   },
   {
-    id: "demo_courtyard",
+    id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100002",
     name: "02_reflecting_courtyard.jpg",
     mimeType: "image/jpeg",
     dataUrl: "/src/assets/images/flow_demo_courtyard_water_1798211212735.jpg",
@@ -20,7 +20,7 @@ const DEMO_ASSETS: MediaAsset[] = [
     height: 768,
   },
   {
-    id: "demo_coffee",
+    id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100003",
     name: "03_morning_pourover.jpg",
     mimeType: "image/jpeg",
     dataUrl: "/src/assets/images/flow_demo_pour_over_1798211213797.jpg",
@@ -28,7 +28,7 @@ const DEMO_ASSETS: MediaAsset[] = [
     height: 768,
   },
   {
-    id: "demo_twilight",
+    id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100004",
     name: "04_twilight_pavilion.jpg",
     mimeType: "image/jpeg",
     dataUrl: "/src/assets/images/flow_demo_twilight_glow_1798211213285.jpg",
@@ -58,7 +58,7 @@ const DEMO_PUBLISH_KIT: PublishKit = {
 
 export function createEmptyProject(): Project {
   return {
-    id: uid("proj"),
+    id: crypto.randomUUID(),
     title: "New Flow Video",
     updatedAt: Date.now(),
     aspectRatio: "9:16",
@@ -80,7 +80,7 @@ export function createEmptyProject(): Project {
 export function createDemoProject(): Project {
   const scenes: Scene[] = [
     {
-      id: "demo_scene_1",
+      id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100011",
       imageId: DEMO_ASSETS[0].id,
       imageUrl: DEMO_ASSETS[0].dataUrl,
       imageName: DEMO_ASSETS[0].name,
@@ -97,7 +97,7 @@ export function createDemoProject(): Project {
       audioStatus: "idle",
     },
     {
-      id: "demo_scene_2",
+      id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100012",
       imageId: DEMO_ASSETS[1].id,
       imageUrl: DEMO_ASSETS[1].dataUrl,
       imageName: DEMO_ASSETS[1].name,
@@ -114,7 +114,7 @@ export function createDemoProject(): Project {
       audioStatus: "idle",
     },
     {
-      id: "demo_scene_3",
+      id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100013",
       imageId: DEMO_ASSETS[2].id,
       imageUrl: DEMO_ASSETS[2].dataUrl,
       imageName: DEMO_ASSETS[2].name,
@@ -131,7 +131,7 @@ export function createDemoProject(): Project {
       audioStatus: "idle",
     },
     {
-      id: "demo_scene_4",
+      id: "b7e45b9e-63f6-4fd1-8a8b-2f2c9d100014",
       imageId: DEMO_ASSETS[3].id,
       imageUrl: DEMO_ASSETS[3].dataUrl,
       imageName: DEMO_ASSETS[3].name,
