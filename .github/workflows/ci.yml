@@ -1,7 +1,7 @@
 name: FlowCut Studio CI
 on:
   push:
-    branches: ["feat/**"]
+    branches: ["main", "feat/**"]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -15,7 +15,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: npm
       - name: Install dependencies
         run: npm install
       - name: Type-check
